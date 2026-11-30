@@ -4,6 +4,6 @@
 ## 📁 Содержание аккаунта
 Аккаунт состоит из нескольких репозиториев:
 
-[Отчеты по работе в НОЦ](https://github.com/Sedel-Egor/Projects_scientific-educational_center)
-[Лабораторные работы по программированию](https://github.com/Sedel-Egor/Lab_on_programming)
-[Ответы на экзаменационные билеты](https://github.com/Sedel-Egor/Answers_on_exam_tickets)
+[Отчеты по работе в НОЦ](https://github.com/Sedel-Egor/Projects_scientific-educational_center)<br>
+[Лабораторные работы по программированию](https://github.com/Sedel-Egor/Lab_on_programming)<br>
+[Ответы на экзаменационные билеты](https://github.com/Sedel-Egor/Answers_on_exam_tickets)<br>
